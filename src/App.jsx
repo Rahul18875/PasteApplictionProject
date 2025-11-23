@@ -2,7 +2,7 @@ import{createBrowserRouter, RouterProvider} from 'react-router-dom'
 import './App.css'
 import ViewPaste from './components/ViewPaste'
 import Navbar from './components/Navbar'
-import Paste from './components/paste'
+import Paste from './components/Paste'
 import Home from './components/Home'
 
 
